@@ -1,0 +1,311 @@
+{
+  "main": {
+    "id": "be5cd050fddbdf79",
+    "type": "split",
+    "children": [
+      {
+        "id": "e57f3e855104bb1a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9590ccdb08e8bb0d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "S7/AlgorithmiqueParallele/sessions/rev_CHAP1_finale.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "rev_CHAP1_finale"
+            }
+          },
+          {
+            "id": "6c900472b3b65c78",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "S7/AlgorithmiqueParallele/sessions/rev_CHAP4_finale.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "rev_CHAP4_finale"
+            }
+          },
+          {
+            "id": "26de75d9c3632ef4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "S7/AlgorithmiqueParallele/syllabus.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "syllabus"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ebfcb5d968366b8b",
+    "type": "split",
+    "children": [
+      {
+        "id": "6d424d789f2f0eb4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1dae782d025aa93e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d9e57c75873457b7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7fe06cefffeb059e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 331.36480712890625
+  },
+  "right": {
+    "id": "79b1627400fd1a8a",
+    "type": "split",
+    "children": [
+      {
+        "id": "10c4a4582724d557",
+        "type": "tabs",
+        "dimension": 19.193857965451055,
+        "children": [
+          {
+            "id": "4f37af6042456df1",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "S7/AlgorithmiqueParallele/sessions/rev_CHAP1_finale.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "fcdb3cbae66d0d65",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c7091b5ed81b7370",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "5e3efa3423921cf8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "5b4eb5fa657dffc1",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "S7/AlgorithmiqueParallele/sessions/revision_CHAP_1_2_END.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          }
+        ]
+      },
+      {
+        "id": "79d504af477d1193",
+        "type": "tabs",
+        "dimension": 80.80614203454894,
+        "children": [
+          {
+            "id": "715ace3529bcecc2",
+            "type": "leaf",
+            "state": {
+              "type": "pi-quiz-bridge-view",
+              "state": {},
+              "icon": "circle-help",
+              "title": "Pi quiz"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 666.6953430175781
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "9590ccdb08e8bb0d",
+  "lastOpenFiles": [
+    "S7/AlgorithmiqueParallele/sources/Chapitre 3 -- Preuve de la profondeur du tri.md",
+    "S7/PFA/Sujets",
+    "S7/PFA",
+    "S7/AlgorithmiqueParallele/sessions/rev_CHAP4_finale.md",
+    "S7/AlgorithmiqueParallele/sessions/rev_CHAP3_finale.md",
+    "S7/AlgorithmiqueParallele/sources/Chapitre 3 -- Tri randomisé.md",
+    "S7/AlgorithmiqueParallele/sources/Chapitre 2 -- PRAM.md",
+    "S7/AlgorithmiqueParallele/sessions/rev_CHAP2_finale.md",
+    "S7/AlgorithmiqueParallele/sources/Chapitre 2 -- Compléments et preuves.md",
+    "S7/AlgorithmiqueParallele/sources/Chapitre 1 -- Introduction.md",
+    "S7/AlgorithmiqueParallele/sessions/rev_CHAP1_finale.md",
+    "S7/AlgorithmiqueParallele/sources/Chapitre 4 -- Ordonnancement.md",
+    "S7/AlgorithmiqueParallele/syllabus.md",
+    "S7/AlgorithmiqueParallele/sources/Chapitre 4 -- Réduction PARTITION et ordonnancement.md",
+    "S7/AlgorithmiqueParallele/sources/AlgoTournoi.canvas",
+    "S7/AlgorithmiqueParallele/sources/Repères -- modèles et complexité parallèle.md",
+    "S7/AlgorithmiqueParallele/sources/Algorithmique Parallele.md",
+    "S7/SystemeGestionBaseDonnee/approfondissement/memo_sgbd_complet.pdf",
+    "S7/SystemeGestionBaseDonnee/sessions/revision_spe2.md",
+    "S7/SystemeGestionBaseDonnee/approfondissement",
+    "S7/SystemeGestionBaseDonnee/sessions/revision_spe.md",
+    "S7/AlgorithmiqueParallele/etat.md",
+    "S7/SystemeGestionBaseDonnee/sources/cours_relations-26.pdf",
+    "S7/SystemeGestionBaseDonnee/sources/cours_conception-2026-2027.pdf",
+    "S7/SystemeGestionBaseDonnee/sources/cours.pdf",
+    "S7/SystemeGestionBaseDonnee/sessions/test_revision_partiel.md",
+    "S7/ProgrammationSysteme/sessions/rev1_processus_et_gestion_memoire.md",
+    "S7/SystemeGestionBaseDonnee/syllabus.md",
+    "S7/AlgorithmiqueParallele/sessions/révision_CHAP_1_2.md",
+    "S7/SystemeGestionBaseDonnee/sources/examen25-26.md",
+    "S7/SystemeGestionBaseDonnee/sources/examen25-26-corr.md",
+    "S7/SystemeGestionBaseDonnee/sources/examen25-26-corr.pdf",
+    "S7/SystemeGestionBaseDonnee/sources/examen25-26.pdf",
+    "Clippings/Les 3 étapes du projet de mobilité de l'ENSEIRB-MATMECA.md",
+    "Clippings",
+    "S7/AlgorithmiqueParallele/sources/Chapitre 4 -- Réduction PARTITION et ordonnancement 1.md",
+    "rupture de contrat de travail.canvas",
+    "Pasted image 20261007154713.png",
+    "Untitled.canvas",
+    "S7/AlgorithmiqueParallele/sources/Untitled.canvas",
+    "Untitled 2.canvas",
+    "learn/assets/thumbnail.png"
+  ]
+}

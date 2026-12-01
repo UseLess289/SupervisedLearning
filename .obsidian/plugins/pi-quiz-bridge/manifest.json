@@ -1,0 +1,9 @@
+{
+	"id": "pi-quiz-bridge",
+	"name": "Pi Quiz Bridge (prototype)",
+	"version": "0.1.0",
+	"minAppVersion": "1.0.0",
+	"description": "Shows active Pi quizzes, returns the answer, and displays Pi's correction in the same card.",
+	"author": "Local prototype",
+	"isDesktopOnly": true
+}

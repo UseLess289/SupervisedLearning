@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"5f240c98b9cab041","type":"text","text":"Licenciement\ninitiative de l'employeur, cause réelle et sérieuse","x":-400,"y":-96,"width":250,"height":132,"color":"1"},
+		{"id":"ff9b58328bb8c4ed","type":"text","text":"Rupture conventionelle\nà l'initiative des deux parties\n","x":-200,"y":80,"width":250,"height":108,"color":"4"},
+		{"id":"a6b9d45a3d5d7829","type":"text","text":"Démission\ninitiative du salarié\n","x":0,"y":-93,"width":250,"height":106,"color":"1"},
+		{"id":"ece7eea737d0c30f","type":"text","text":"Faute grave\nnuit à l'employeur","x":-1010,"y":-180,"width":250,"height":60},
+		{"id":"c4281c3226954fe1","type":"text","text":"Incapacité\nMaladie pro, accident du travail. Le doit protège pendant 1 an\n","x":-720,"y":-300,"width":250,"height":120},
+		{"id":"95119b009b261d7c","type":"text","text":"Motif personnel\n\n","x":-720,"y":-56,"width":250,"height":52},
+		{"id":"986bf843b7d31622","type":"text","text":"Insuffisance professionelle\nL'employé n'est pas assez bon, n'atteint pas ses objectifs atteignables\n","x":-1160,"y":-91,"width":250,"height":122},
+		{"id":"7c50da5f556a3e7b","type":"text","text":"Perte de confiance\nEspionage, vol, sabotage (presomption forte)","x":-1160,"y":80,"width":250,"height":103},
+		{"id":"fd9ff00ceb70f5ee","type":"text","text":"Motif économique\n","x":-400,"y":-240,"width":250,"height":60},
+		{"id":"01f8482d05a371af","type":"text","text":"Elements de la vie privé\nart6 code civil, toute personne a droit au respect de sa vie privée. \n\nMais dans notre vie privée, on peut porter atteinte à l'entreprise","x":-820,"y":100,"width":350,"height":177}
+	],
+	"edges":[
+		{"id":"6d8be6d385a1a1db","fromNode":"5f240c98b9cab041","fromSide":"bottom","toNode":"ff9b58328bb8c4ed","toSide":"left","toEnd":"none","color":"1"},
+		{"id":"163323aa22dea10b","fromNode":"a6b9d45a3d5d7829","fromSide":"bottom","toNode":"ff9b58328bb8c4ed","toSide":"right","toEnd":"none","color":"1"},
+		{"id":"190f9f944d8be9bc","fromNode":"ece7eea737d0c30f","fromSide":"bottom","toNode":"95119b009b261d7c","toSide":"top"},
+		{"id":"e7a3acc6828021aa","fromNode":"c4281c3226954fe1","fromSide":"bottom","toNode":"95119b009b261d7c","toSide":"top"},
+		{"id":"82be1205c71a0d06","fromNode":"95119b009b261d7c","fromSide":"right","toNode":"5f240c98b9cab041","toSide":"left"},
+		{"id":"35b8eec36f8025e2","fromNode":"fd9ff00ceb70f5ee","fromSide":"bottom","toNode":"5f240c98b9cab041","toSide":"top"},
+		{"id":"9d5bc8ff65549e1e","fromNode":"986bf843b7d31622","fromSide":"right","toNode":"95119b009b261d7c","toSide":"left"},
+		{"id":"fc291f94263b6d72","fromNode":"7c50da5f556a3e7b","fromSide":"right","toNode":"95119b009b261d7c","toSide":"left"},
+		{"id":"15899700c915387c","fromNode":"01f8482d05a371af","fromSide":"top","toNode":"95119b009b261d7c","toSide":"bottom"}
+	]
+}

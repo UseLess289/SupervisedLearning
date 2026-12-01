@@ -1,0 +1,1 @@
+./S7/ProgrammationSysteme/sessions/rev1_processus_et_gestion_memoire.md
