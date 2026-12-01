@@ -187,6 +187,136 @@
 	margin-top: 1rem;
 }
 
+.pi-quiz-bridge-hint {
+	color: var(--text-muted);
+	font-size: var(--font-smaller);
+	margin: 0 0 0.5rem;
+}
+
+/* order */
+.pi-quiz-bridge-order {
+	display: grid;
+	gap: 0.45rem;
+	margin: 0.55rem 0;
+}
+
+.pi-quiz-bridge-order-item {
+	display: flex;
+	align-items: center;
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	gap: 0.7rem;
+	padding: 0.55rem 0.8rem;
+}
+
+.pi-quiz-bridge-order-label {
+	flex: 1;
+	line-height: 1.45;
+	min-width: 0;
+}
+
+.pi-quiz-bridge-order-label p {
+	margin: 0;
+}
+
+.pi-quiz-bridge-order-buttons {
+	display: flex;
+	flex: 0 0 auto;
+	gap: 0.35rem;
+}
+
+.pi-quiz-bridge-order-buttons button {
+	border-radius: var(--button-radius);
+	min-height: 2rem;
+	min-width: 2.2rem;
+	padding: 0.2rem 0.5rem;
+}
+
+.pi-quiz-bridge-order-buttons button:disabled {
+	opacity: 0.4;
+}
+
+/* match */
+.pi-quiz-bridge-match {
+	display: grid;
+	gap: 0.45rem;
+	margin: 0.55rem 0;
+}
+
+.pi-quiz-bridge-match-row {
+	display: flex;
+	align-items: center;
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	gap: 0.7rem;
+	padding: 0.55rem 0.8rem;
+}
+
+.pi-quiz-bridge-match-label {
+	flex: 1;
+	line-height: 1.45;
+	min-width: 0;
+}
+
+.pi-quiz-bridge-match-select {
+	flex: 0 1 16rem;
+	min-height: 2.2rem;
+}
+
+/* cloze */
+.pi-quiz-bridge-cloze {
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	line-height: 2.1;
+	margin: 0.55rem 0;
+	padding: 0.7rem 0.8rem;
+}
+
+.pi-quiz-bridge-cloze-blank {
+	display: inline-block;
+	margin: 0 0.2rem;
+	min-height: 1.9rem;
+	min-width: 6rem;
+	vertical-align: middle;
+}
+
+/* numeric */
+.pi-quiz-bridge-numeric {
+	margin: 0.55rem 0;
+}
+
+.pi-quiz-bridge-numeric input {
+	box-sizing: border-box;
+	min-height: 2.4rem;
+	width: 100%;
+}
+
+/* diagram */
+.pi-quiz-bridge-diagram {
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	margin: 0.55rem 0 1rem;
+	max-width: 100%;
+	overflow: auto;
+	padding: 0.7rem;
+	text-align: center;
+}
+
+.pi-quiz-bridge-diagram img,
+.pi-quiz-bridge-diagram svg {
+	height: auto;
+	max-width: 100%;
+}
+
+/* feedback rows for non-choice types */
+.pi-quiz-bridge-feedback-option span + span {
+	line-height: 1.45;
+}
+
 .pi-quiz-bridge-card > button,
 .pi-quiz-bridge-controls button {
 	border-radius: var(--button-radius);

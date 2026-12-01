@@ -27,8 +27,9 @@ Work in the subject folder I name. If I don't name one, ask me which.
 
 1. Identify the subject.
 2. Read `etat.md` and `syllabus.md`. Start from what is `fragile` or not yet seen, not from zero.
-3. If `syllabus.md` is empty and `sources/` has material, propose generating it (concepts + the source file and page/section for each). Wait for my go-ahead.
-4. Then follow the `teach` skill (probe → plan → teach), restricted to what the course covers unless I ask for more.
+3. **Due queue first**: the FSRS index (`S7/<Subject>/.fsrs-index.json`, one card per quiz block) is surfaced automatically at session start — re-quiz every block whose `next_review` is due today or overdue (via `quiz`, with fresh context/values) BEFORE the probe on new material. You can also call `fsrs_due_queue` to list them.
+4. If `syllabus.md` is empty and `sources/` has material, propose generating it (concepts + the source file and page/section for each). Wait for my go-ahead.
+5. Then follow the `teach` skill (probe → plan → teach), restricted to what the course covers unless I ask for more.
 
 ## Grounding
 
@@ -49,7 +50,7 @@ Format: one row per concept, concept names identical to `syllabus.md`.
 
 - Statut is one of: `non vu`, `fragile`, `acquis`.
 - Update a row right after the quiz on that concept, not at the end of the session.
-- Base a status change only on quiz results, never on my saying "got it". A confidence rating can guide follow-up questions, but does not by itself change a status.
+- Base a status change only on quiz results, never on my saying "got it". A confidence rating can guide follow-up questions, but does not by itself change a status. (`quiz` tool results remain the ONLY evidence that changes a status — this includes the card-level FSRS scheduling, which also consumes only `quiz` results.)
 - Default rule: after teaching in a session, the best status is `fragile`. A concept becomes `acquis` only after a correct answer in a later session.
 - A wrong answer sets it back to `fragile`. Note the misconception in one short factual line.
 - Edit rows in place. Keep the file short; do not append history.

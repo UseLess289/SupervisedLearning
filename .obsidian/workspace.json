@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "S7/AlgorithmiqueParallele/sessions/rev_CHAP1_finale.md",
+                "file": "S7/ArchitectureReseauxTCPIP/sessions/test-v2.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "rev_CHAP1_finale"
+              "title": "test-v2"
             }
           },
           {
@@ -141,7 +141,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 331.36480712890625
+    "width": 246.36874389648438,
+    "collapsed": true
   },
   "right": {
     "id": "79b1627400fd1a8a",
@@ -158,7 +159,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "S7/AlgorithmiqueParallele/sessions/rev_CHAP1_finale.md",
+                "file": "S7/ArchitectureReseauxTCPIP/sessions/test-v2.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -250,7 +251,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 666.6953430175781
+    "width": 812.2734375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -265,6 +266,11 @@
   },
   "active": "9590ccdb08e8bb0d",
   "lastOpenFiles": [
+    "S7/ArchitectureReseauxTCPIP/approfondissement/anki-export-2026-12-01.tsv",
+    "S7/ArchitectureReseauxTCPIP/approfondissement",
+    "S7/AlgorithmiqueParallele/sessions/Untitled.md",
+    "S7/ArchitectureReseauxTCPIP/sessions/test-v2.md",
+    "S7/AlgorithmiqueParallele/sessions/rev_CHAP1_finale.md",
     "S7/AlgorithmiqueParallele/sources/Chapitre 3 -- Preuve de la profondeur du tri.md",
     "S7/PFA/Sujets",
     "S7/PFA",
@@ -275,7 +281,6 @@
     "S7/AlgorithmiqueParallele/sessions/rev_CHAP2_finale.md",
     "S7/AlgorithmiqueParallele/sources/Chapitre 2 -- Compléments et preuves.md",
     "S7/AlgorithmiqueParallele/sources/Chapitre 1 -- Introduction.md",
-    "S7/AlgorithmiqueParallele/sessions/rev_CHAP1_finale.md",
     "S7/AlgorithmiqueParallele/sources/Chapitre 4 -- Ordonnancement.md",
     "S7/AlgorithmiqueParallele/syllabus.md",
     "S7/AlgorithmiqueParallele/sources/Chapitre 4 -- Réduction PARTITION et ordonnancement.md",
@@ -298,9 +303,6 @@
     "S7/SystemeGestionBaseDonnee/sources/examen25-26-corr.md",
     "S7/SystemeGestionBaseDonnee/sources/examen25-26-corr.pdf",
     "S7/SystemeGestionBaseDonnee/sources/examen25-26.pdf",
-    "Clippings/Les 3 étapes du projet de mobilité de l'ENSEIRB-MATMECA.md",
-    "Clippings",
-    "S7/AlgorithmiqueParallele/sources/Chapitre 4 -- Réduction PARTITION et ordonnancement 1.md",
     "rupture de contrat de travail.canvas",
     "Pasted image 20261007154713.png",
     "Untitled.canvas",
