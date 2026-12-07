@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "e57f3e855104bb1a",
+        "id": "79bb8e697d17054d",
         "type": "tabs",
         "children": [
           {
-            "id": "9590ccdb08e8bb0d",
+            "id": "b41edf818169c11f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "S7/ArchitectureReseauxTCPIP/sessions/test-v2.md",
+                "file": "S7/IntegrerEntreprise/sessions/main_train.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": true,
@@ -28,55 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "test-v2"
-            }
-          },
-          {
-            "id": "6c900472b3b65c78",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "S7/AlgorithmiqueParallele/sessions/rev_CHAP4_finale.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "rev_CHAP4_finale"
-            }
-          },
-          {
-            "id": "26de75d9c3632ef4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "S7/AlgorithmiqueParallele/syllabus.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "syllabus"
+              "title": "main_train"
             }
           }
         ]
@@ -141,7 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 246.36874389648438,
+    "width": 283.64453125,
     "collapsed": true
   },
   "right": {
@@ -151,7 +103,7 @@
       {
         "id": "10c4a4582724d557",
         "type": "tabs",
-        "dimension": 19.193857965451055,
+        "dimension": 20.92592592592592,
         "children": [
           {
             "id": "4f37af6042456df1",
@@ -159,9 +111,9 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "S7/ArchitectureReseauxTCPIP/sessions/test-v2.md",
+                "file": "S7/ArchitectureReseauxTCPIP/sessions/PT2.md",
                 "linksCollapsed": false,
-                "unlinkedCollapsed": true
+                "unlinkedCollapsed": false
               },
               "icon": "links-going-out",
               "title": "Outgoing links"
@@ -202,7 +154,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Welcome.md",
+                "file": "S7/IntegrerEntreprise/sessions/main_train.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -217,7 +169,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "S7/AlgorithmiqueParallele/sessions/revision_CHAP_1_2_END.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -229,13 +180,24 @@
               "icon": "links-coming-in",
               "title": "Backlinks"
             }
+          },
+          {
+            "id": "25a92159c0ffe1f5",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {},
+              "icon": "lucide-info",
+              "title": "File properties"
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       },
       {
         "id": "79d504af477d1193",
         "type": "tabs",
-        "dimension": 80.80614203454894,
+        "dimension": 79.07407407407408,
         "children": [
           {
             "id": "715ace3529bcecc2",
@@ -251,7 +213,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 812.2734375
+    "width": 910.19921875,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -264,50 +227,57 @@
       "bases:Create new base": false
     }
   },
-  "active": "9590ccdb08e8bb0d",
+  "active": "b41edf818169c11f",
   "lastOpenFiles": [
+    "S7/IntegrerEntreprise/sessions/main_train.md",
+    "notes.md~",
+    "S7/IntegrerEntreprise/sources/droit_de_travail_1.webp",
+    "S7/IntegrerEntreprise/sources/droit_de_travail_2.webp",
+    "S7/IntegrerEntreprise/sources/droit_de_travail_3.webp",
+    "S7/IntegrerEntreprise/sources/droit_de_travail_4.webp",
+    "S7/IntegrerEntreprise/sources/Economie_Partie1_Cours.pdf",
+    "S7/IntegrerEntreprise/sources/Cours 2.md",
+    "S7/IntegrerEntreprise/sources/Cours 1.md",
+    "S7/IntegrerEntreprise/syllabus.md",
+    "S7/IntegrerEntreprise/etat.md",
+    "S7/ArchitectureReseauxTCPIP/sources/Cours RE202_2026_2027.pdf",
+    "S7/ArchitectureReseauxTCPIP/sessions/TD_addressage_sousdivision.md",
+    "S7/ArchitectureReseauxTCPIP/sessions/PT3.md",
+    "S7/ArchitectureReseauxTCPIP/etat.md",
+    "S7/ArchitectureReseauxTCPIP/sessions/PT2.md",
+    "notes.md",
+    "S7/ArchitectureReseauxTCPIP/sessions/arp_to_pt3.md",
+    "S7/ArchitectureReseauxTCPIP/sources/reso12.webp",
+    "S7/ArchitectureReseauxTCPIP/sources/reso11.webp",
+    "S7/ArchitectureReseauxTCPIP/sources/reso10.webp",
+    "S7/ArchitectureReseauxTCPIP/sources/reso9.webp",
+    "S7/ArchitectureReseauxTCPIP/sources/reso8.webp",
+    "S7/ArchitectureReseauxTCPIP/sources/reso7.webp",
+    "Downloads/blabla_2A/astien_3",
+    "Downloads/blabla_2A",
+    "Downloads",
+    "S7/ArchitectureReseauxTCPIP/sessions/begin_to_arp.md",
+    "S7/ArchitectureReseauxTCPIP/sources/Cours RE202_2026_2027.md",
+    "blabla_2A.zip",
+    "S7/ArchitectureReseauxTCPIP/syllabus.md",
+    "S7/ArchitectureReseauxTCPIP/sessions/Fragmentation_paquets_2.md",
+    "S7/ArchitectureReseauxTCPIP/sessions/Fragmentation_paquets_1.md",
+    "S7/ArchitectureReseauxTCPIP/sessions/test-v2.md",
     "S7/ArchitectureReseauxTCPIP/approfondissement/anki-export-2026-12-01.tsv",
     "S7/ArchitectureReseauxTCPIP/approfondissement",
     "S7/AlgorithmiqueParallele/sessions/Untitled.md",
-    "S7/ArchitectureReseauxTCPIP/sessions/test-v2.md",
     "S7/AlgorithmiqueParallele/sessions/rev_CHAP1_finale.md",
     "S7/AlgorithmiqueParallele/sources/Chapitre 3 -- Preuve de la profondeur du tri.md",
     "S7/PFA/Sujets",
-    "S7/PFA",
     "S7/AlgorithmiqueParallele/sessions/rev_CHAP4_finale.md",
     "S7/AlgorithmiqueParallele/sessions/rev_CHAP3_finale.md",
     "S7/AlgorithmiqueParallele/sources/Chapitre 3 -- Tri randomisé.md",
     "S7/AlgorithmiqueParallele/sources/Chapitre 2 -- PRAM.md",
     "S7/AlgorithmiqueParallele/sessions/rev_CHAP2_finale.md",
-    "S7/AlgorithmiqueParallele/sources/Chapitre 2 -- Compléments et preuves.md",
-    "S7/AlgorithmiqueParallele/sources/Chapitre 1 -- Introduction.md",
-    "S7/AlgorithmiqueParallele/sources/Chapitre 4 -- Ordonnancement.md",
-    "S7/AlgorithmiqueParallele/syllabus.md",
-    "S7/AlgorithmiqueParallele/sources/Chapitre 4 -- Réduction PARTITION et ordonnancement.md",
     "S7/AlgorithmiqueParallele/sources/AlgoTournoi.canvas",
-    "S7/AlgorithmiqueParallele/sources/Repères -- modèles et complexité parallèle.md",
-    "S7/AlgorithmiqueParallele/sources/Algorithmique Parallele.md",
-    "S7/SystemeGestionBaseDonnee/approfondissement/memo_sgbd_complet.pdf",
-    "S7/SystemeGestionBaseDonnee/sessions/revision_spe2.md",
-    "S7/SystemeGestionBaseDonnee/approfondissement",
-    "S7/SystemeGestionBaseDonnee/sessions/revision_spe.md",
-    "S7/AlgorithmiqueParallele/etat.md",
-    "S7/SystemeGestionBaseDonnee/sources/cours_relations-26.pdf",
-    "S7/SystemeGestionBaseDonnee/sources/cours_conception-2026-2027.pdf",
-    "S7/SystemeGestionBaseDonnee/sources/cours.pdf",
-    "S7/SystemeGestionBaseDonnee/sessions/test_revision_partiel.md",
-    "S7/ProgrammationSysteme/sessions/rev1_processus_et_gestion_memoire.md",
-    "S7/SystemeGestionBaseDonnee/syllabus.md",
-    "S7/AlgorithmiqueParallele/sessions/révision_CHAP_1_2.md",
-    "S7/SystemeGestionBaseDonnee/sources/examen25-26.md",
-    "S7/SystemeGestionBaseDonnee/sources/examen25-26-corr.md",
-    "S7/SystemeGestionBaseDonnee/sources/examen25-26-corr.pdf",
-    "S7/SystemeGestionBaseDonnee/sources/examen25-26.pdf",
     "rupture de contrat de travail.canvas",
-    "Pasted image 20261007154713.png",
     "Untitled.canvas",
     "S7/AlgorithmiqueParallele/sources/Untitled.canvas",
-    "Untitled 2.canvas",
-    "learn/assets/thumbnail.png"
+    "Untitled 2.canvas"
   ]
 }
