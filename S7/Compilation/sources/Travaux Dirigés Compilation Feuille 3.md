@@ -4,6 +4,8 @@
 > Malgré son nom, le PDF contient **trois feuilles imprimées**, dans cet ordre : Feuille 3 (p. 1–2 du PDF), Feuille 2 (p. 3–4), Feuille 1 (p. 5–9). Les feuilles 1 et 2 portent l'en-tête « ENSEIRB 2025/2026 », la feuille 3 « 2026/2027 ».
 > Le texte imprimé est retranscrit tel quel (coquilles comprises). Les rares annotations manuscrites sont signalées par **[Manuscrit : …]**. `[coupé]` = bord de page rogné au scan.
 > Aucune correction d'exercice ne figure dans le PDF.
+>
+> **Ajouts hors cours** : les encadrés `[!tip] Hors cours` ne viennent **pas** des feuilles de TD ni du cours (connaissances générales, sources citées). Ils donnent du vocabulaire ou du contexte. Ceux qui contiennent une piste de solution sont **repliés** (cliquer pour ouvrir) : à ouvrir après avoir cherché l'exercice.
 
 ---
 
@@ -60,6 +62,9 @@ F -> id         {$$ = newreg(); printf("r%i = %s;\n",$$,$1,yytext);}
    | (E)        {$$=$2;}
 ```
 
+> [!warning] Cohérence (coquille de l'énoncé imprimé, vérifiée sur le PDF)
+> Pour `F -> id` et `F -> cst`, le format `"r%i = %s;\n"` attend **2** arguments (un entier, une chaîne), mais l'énoncé en passe 3 : `$$, $1, yytext`. Avec ces arguments, `%s` recevrait `$1` au lieu du texte du token. L'intention est clairement `printf("r%i = %s;\n", $$, yytext);` : on met dans le nouveau registre la valeur lexicale du token (nom de variable ou constante), lue dans `yytext`.
+
 étendue par la règle d'affectation `A -> id = E`, le non terminal `A` étant le nouveau start-symbol, avec
 
 ```c
@@ -79,6 +84,10 @@ int   newreg() {
 2. *proposer un jeu d'action sémantique permettant de générer du P-code.*
 
 *Dans tous les cas, on pourra tester la correction des solutions proposées sur des exemples bien choisis.*
+
+> [!tip]- Hors cours — attributs synthétisés et hérités (piste pour l'ex. 4)
+> Les attributs `$$` calculés à partir de `$1`, `$2`… (les fils) sont dits **synthétisés** : l'information remonte dans l'arbre, ce qui correspond à l'ordre postfixe décrit ci-dessus. Une grammaire dont tous les attributs sont synthétisés est dite **S-attribuée** ; c'est le cas naturel de YACC.
+> Avec E'TE', l'opérande gauche d'un `+` est calculé **avant** d'entrer dans `E'` (règle `E -> TE'`). Il faut donc transmettre une information du père ou du frère gauche vers `E'` : un attribut **hérité**. En YACC, on contourne cela avec des variables globales ou une pile explicite, ou avec la notation `$0` (valeur du symbole situé juste avant dans la pile), qui est une particularité de YACC/BISON.
 
 ---
 
@@ -115,7 +124,7 @@ S -> a S b S | e
 
   *Indication : on pourra faire une récurrence sur la taille des mots de Dyck, ces derniers étant définis comme dérivant de S par la grammaire ci-dessus.*
 - (b) *En déduire une fonction récursive qui associe à chaque entrée* $w \in (a + b)^*$ *un arbre de dérivation de S en w s'il en existe, et qui retourne une erreur sinon.*
-- (c) *Trouver un argument permettant d'affirmer que cet arbre de dérivation est le seul possible. En déduire que la grammaire est non ambigüe.* **[Manuscrit : « L'algo b) est déterministe. »]**
+- (c) *Trouver un argument permettant d'affirmer que cet arbre de dérivation est le seul possible. En déduire que la grammaire est non ambigüe.* **[Manuscrit : « L'algorithme b) est déterministe. »]**
 
 *Indications pour le (b) : on lira le mot d'entrée de gauche à droite, les appels récursifs variants selon que le mot w d'entrée est de la forme e, aw' ou bw'. On vérifiera aussi que pour tout mot de Dick de la forme aw' il existe une unique décomposition de* $w' = w_1 b w_2$ *avec* $w_1$ *et* $w_2$ *deux mots de Dick.*
 
@@ -162,6 +171,10 @@ if id then if id then nop else nop
 **▸ Exercice 6.** *Proposer une grammaire non ambigüe permettant de définir le même langage. Votre grammaire devra, comme dans le langage C, "forcer" l'association du "else" avec le "if-then" qui précède le plus proche qui n'est pas déjà "fermé" par un "else".*
 
 *Indication : on pourra distinguer les instructions complètes, de type "if-then-else" des instructions conditionelles incomplètes, de type "if-then". Dans quelles sous-instructions du "if-then" ou du "if-then-else" on ne souhaite pas voir de "if-then" ouvert ? Ou mettre le "nop" (et les autres instructions) ? On pourra utiliser pour cela plus de non-terminaux.*
+
+> [!tip]- Hors cours — « dangling else » (piste pour l'ex. 6)
+> Ce problème classique s'appelle le **dangling else** (« else pendant »). La solution grammaticale usuelle distingue les instructions **appariées** (*matched* : tout `if` y a son `else`) et **non appariées** (*unmatched*). Entre `then` et `else`, on n'autorise qu'une instruction appariée.
+> En pratique, YACC/BISON ne demandent pas de récrire la grammaire : l'ambiguïté se manifeste comme un **conflit shift/reduce**, que BISON résout par défaut en faveur du *shift*, ce qui attache le `else` au `if` le plus proche (comportement de C). Voir le manuel de Bison, section *Shift/Reduce Conflicts* : https://www.gnu.org/software/bison/manual/html_node/Shift_002fReduce.html
 
 **[Manuscrit, bas de page, notes éparses :]**
 - « if true then nop »
@@ -259,7 +272,7 @@ On cherchera en particulier à faire apparaitre des "schémas" de compilation, c
 (a) x = y1 + ((y2 * (y3 + y4)) * y5);
 (b) x = (y1 + y2) * y3 + (y4 * y5);
 ```
-**[Manuscrit : « Les opéra° ne se font qu'avec les registres. »]**
+**[Manuscrit : « Les opérations ne se font qu'avec les registres. »]**
 
 *Indication : on pourra réutiliser verbatim les noms de variables (typées entiers) apparaissant dans ces expressions, dites variables utilisateurs, en ajoutant autant de registres compilateurs ou variables internes que necessaire. Remarque, on ne cherchera pas à réutiliser des registres.*
 
@@ -271,7 +284,7 @@ On cherchera en particulier à faire apparaitre des "schémas" de compilation, c
 ```
 (c) x = (y1 + (y2*(y3+y4))*((y5*y6)+(y7*((y8*y9)+y10)));
 ```
-**[Manuscrit : « POSTFIXE = ss-arb gauch → ss-a droit → racine. »]**
+**[Manuscrit : « POSTFIXE = sous-arbre gauche → sous-arbre droit → racine. »]**
 
 *en appliquant la méthode suivante :*
 1. *Dessiner l'arbre syntaxique de cette instruction,*
@@ -325,6 +338,14 @@ Quels schémas de traduction dirigée par la syntaxe peut-on mettre en oeuvre.
 
 *On observera que la production de code optimal nécessite deux passes, c'est à dire deux lectures (d'une représentation) du code source.*
 
+> [!tip]- Hors cours — algorithme de Sethi–Ullman (contient la solution de l'ex. 6)
+> Le résultat attendu est connu sous le nom d'**algorithme de Sethi–Ullman** (R. Sethi, J. D. Ullman, *The Generation of Optimal Code for Arithmetic Expressions*, JACM 17(4), 1970). Les étiquettes calculées s'appellent aussi **nombres d'Ershov**.
+> - **1ʳᵉ passe** (postfixe) : on étiquette chaque nœud par le nombre de registres nécessaires.
+>   - Feuille : 1. Certaines présentations mettent 0 pour une feuille droite, quand elle peut être un opérande mémoire ou constant ; vérifier la convention du cours.
+>   - Nœud binaire de fils étiquetés $l_1, l_2$ : $\max(l_1, l_2)$ si $l_1 \neq l_2$, et $l_1 + 1$ si $l_1 = l_2$.
+> - **2ᵉ passe** : on produit le code en évaluant **d'abord le sous-arbre de plus grande étiquette**, puis l'autre, avec un registre de moins disponible. Cela exploite la liberté d'ordre d'évaluation des opérandes (ex. 1, remarque).
+> Référence accessible : https://en.wikipedia.org/wiki/Sethi%E2%80%93Ullman_algorithm
+
 ## 5 Compilation "paresseuse" des booléens
 
 La compilation « paresseuse » des booléens met en oeuvre les principes suivants :
@@ -367,6 +388,11 @@ do p1 until b;
 4. *En déduire un schéma récursif de traduction des expressions booléennes en représentation paresseuse qui s'appuie sur leur arbre de syntaxe abstraite.* **[Manuscrit, en marge : « ??? »]**
 
 *Note historique : cette propriété des booléens est utilisée par Alonzo Church dans son codage des booléens (et des conditionelles) en λ-calcul en posant* $true = \lambda x \lambda y.x$ *et* $false = \lambda x \lambda y.y$. *On construit alors facilement le code de la fonction* $ifte$ *(if-then-else) qui, appliquée à trois arguments* $b$, $x$ *et* $y$ *vaut* $x$ *si* $b$ *est vrai et qui vaut* $y$ *si* $b$ *est faux. Il suffit de poser* $ifte = \lambda b \lambda x \lambda y.(b\ x\ y)$.
+
+> [!tip]- Hors cours — vocabulaire et technique (piste pour les ex. 8–9)
+> Cette sémantique s'appelle **évaluation en court-circuit** (*short-circuit evaluation*) ; ce sont les opérateurs `&&` et `||` de C, par opposition à `&` et `|` qui évaluent toujours les deux opérandes. Le code produit, qui ne calcule jamais de valeur booléenne mais branche directement vers `lt` ou `lf`, est appelé **code à sauts** (*jumping code*).
+> Idée clé pour la conjonction $e_1 \wedge e_2$ : si $e_1$ est vrai, on continue avec $e_2$ ; si $e_1$ est faux, on va directement au label « faux » de toute l'expression. La négation ne produit aucun code : elle **échange** `lt` et `lf`.
+> Quand on produit le code en une seule passe, on ne connaît pas encore l'adresse des labels cibles. La technique classique pour cela est le **backpatching** : on émet des `goto` incomplets, qu'on complète plus tard (Aho, Lam, Sethi, Ullman, *Compilers: Principles, Techniques, and Tools*, 2ᵉ éd., chapitre 6, « dragon book »).
 
 ## 6 Autre langage cible — P-code
 
@@ -429,5 +455,11 @@ store
 [o]ù `@x`, `@y` et `@z` désignent les valeurs gauches (adresses) des variables x, y et z que le compilateur aura eu le soin de [d]éterminer⁽⁴⁾.
 
 **▸ Exercice 10.** *Même question que précédemment pour les code (a), (b) et (c) en générant du P-code.*
+
+> [!tip] Hors cours — origine et descendance du P-code
+> Le P-code vient du compilateur **Pascal-P**, développé dans l'équipe de Niklaus Wirth à l'ETH Zürich (Pascal-P1 en 1973, P4 vers 1976). Ce compilateur produisait du code pour une **machine à pile hypothétique**, qu'un petit interpréteur exécutait. Il suffisait donc de réécrire cet interpréteur pour porter Pascal sur une nouvelle machine. UCSD Pascal (p-System, vers 1977) en est dérivé.
+> Le même principe de machine à pile se retrouve dans le bytecode de la JVM (Java), celui de CPython et WebAssembly.
+> Une conséquence pour l'ex. 10 : comme il n'y a pas de registres, la question du nombre de registres (§4) devient celle de la **hauteur maximale de pile**.
+> Source : https://en.wikipedia.org/wiki/P-code_machine
 
 > (4). Les adresses des variables peuvent être, par exemple, des adresses sur la pile pour des variables locales, dans le segment de données pour des variables globales, dans le tas pour des variables dynamiques…
