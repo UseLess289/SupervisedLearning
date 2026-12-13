@@ -4,7 +4,7 @@
       "command": "npx",
       "args": ["-y", "@cocal/google-calendar-mcp"],
       "env": {
-        "GOOGLE_OAUTH_CREDENTIALS": "/home/sam-workstation1/.config/pi-mcp/client_secret_106489960818-46d64fdg7mu9vq74v78cp7bina2pdsu2.apps.googleusercontent.com.json",
+        "GOOGLE_OAUTH_CREDENTIALS": "${GOOGLE_OAUTH_CREDENTIALS}",
         "ENABLED_TOOLS": "create-event,list-events,list-calendars,search-events"
       }
     }
