@@ -1,0 +1,33 @@
+# Syllabus — Compilation
+
+Concepts repérés dans les notes de cours manuscrites et les feuilles de TD (transcriptions dans `sources/`). Les références renvoient à la page du PDF transcrit (« Page n ») ou à la feuille/l'exercice de TD.
+
+> [!warning] Syllabus provisoire
+> Établi à partir d'une première transcription qui n'a pas encore été relue. Les notes s'arrêtent au début de l'analyse syntaxique (LR(0)-items) ; les chapitres suivants du cours ne sont pas encore dans `sources/`.
+
+| Concept | Où dans les sources |
+|---|---|
+| Langages source et cible ; compilateur et interpréteur | [[sources/COMPILATION#Page 1 (numérotée 1)\|COMPILATION, p. 1]] |
+| Informations statiques et dynamiques ; indécidabilité de la correction | [[sources/COMPILATION#Page 1 (numérotée 1)\|COMPILATION, p. 1]] |
+| Phases du compilateur, couches et passes | [[sources/COMPILATION#Page 2 (non numérotée)\|COMPILATION, p. 2]], [[sources/COMPILATION#Page 3 (numérotée 2)\|p. 3]] (phases amont, code intermédiaire), [[sources/COMPILATION#Page 4 (numérotée 3)\|p. 4]] (phases amont/avales, erreurs par phase, phase vs passe, complexité) |
+| Analyse lexicale : tokens et expressions régulières | [[sources/COMPILATION#I / Analyse lexicale\|COMPILATION, p. 2, I]] ; [[sources/COMPILATION#OUTILS POUR L'ANALYSE LEXICALE\|p. 4, outils]] |
+| Arbre de syntaxe abstraite et analyses sémantiques | [[sources/COMPILATION#II / Analyse syntaxique\|COMPILATION, p. 2, II]] ; [[sources/COMPILATION#III / Analyses Sémantiques.\|p. 3, III]] ; [[sources/Travaux Dirigés Compilation Feuille 3#Préambule aux exercices de "compilation à la main"\|TD Feuille 1, préambule]] |
+| Code 3 adresses | [[sources/COMPILATION#IV - Production de code.\|COMPILATION, p. 3, IV]] ; [[sources/Travaux Dirigés Compilation Feuille 3#1 Un premier langage cible — le code 3 adresses\|TD Feuille 1, §1]] |
+| Compilation des expressions arithmétiques en code 3 adresses | [[sources/Travaux Dirigés Compilation Feuille 3#2 Compilation de calculs simples\|TD Feuille 1, §2, ex. 1–2]] |
+| Gestion des adresses et pointeurs en code 3 adresses | [[sources/Travaux Dirigés Compilation Feuille 3#2 Compilation de calculs simples\|TD Feuille 1, §2, ex. 3]] |
+| Compilation des instructions de contrôle | [[sources/Travaux Dirigés Compilation Feuille 3#3 Compilation des instructions de contrôle\|TD Feuille 1, §3, ex. 4]] |
+| Optimisation du nombre de registres | [[sources/Travaux Dirigés Compilation Feuille 3#4 Optimisation du nombre de registres\|TD Feuille 1, §4, ex. 5–6]] |
+| Compilation paresseuse des booléens | [[sources/Travaux Dirigés Compilation Feuille 3#5 Compilation "paresseuse" des booléens\|TD Feuille 1, §5, ex. 7–9]] |
+| P-code | [[sources/Travaux Dirigés Compilation Feuille 3#6 Autre langage cible — P-code\|TD Feuille 1, §6, ex. 10]] ; [[sources/Travaux Dirigés Compilation Feuille 3#2 Production de code pour expressions arithmétiques\|TD Feuille 3, ex. 3 (4) et ex. 4]] |
+| Grammaires hors contexte : définition, dérivations, langage engendré | [[sources/COMPILATION#Page 5 (numérotée 4)\|COMPILATION, p. 5]] (règles de production, terminaux/non-terminaux) ; [[sources/COMPILATION#Page 6 (numérotée 5)\|p. 6]] (définition formelle, dérivation, $L(G)$) ; [[sources/Travaux Dirigés Compilation Feuille 3#Feuille 2 — Grammaires\|TD Feuille 2, introduction]] |
+| Langage défini comme plus petit point fixe | [[sources/COMPILATION#Page 5 (numérotée 4)\|COMPILATION, p. 5]] |
+| Expressivité : grammaires contextuelles, hors contexte et machines de Turing | [[sources/COMPILATION#Page 6 (numérotée 5)\|COMPILATION, p. 6]] ; [[sources/COMPILATION#Page 7 (numérotée 6)\|p. 7]] (palindromes) |
+| Arbres de dérivation et ambiguïté | [[sources/COMPILATION#Page 7 (numérotée 6)\|COMPILATION, p. 7]] ; [[sources/Travaux Dirigés Compilation Feuille 3#2 Un peu plus sur les grammaires\|TD Feuille 2, ex. 4]] |
+| Grammaires des expressions arithmétiques (ETF et E'TE') | [[sources/COMPILATION#Page 7 (numérotée 6)\|COMPILATION, p. 7]] (grammaire E/T/F non ambiguë) ; [[sources/Travaux Dirigés Compilation Feuille 3#1 Syntaxe des expressions arithmétiques\|TD Feuille 3, ex. 1–2]] |
+| Mots de Dyck | [[sources/Travaux Dirigés Compilation Feuille 3#1 Les mots de Dyck – mots de parenthèses\|TD Feuille 2, ex. 1–3]] |
+| Ambiguïté du if-then-else | [[sources/Travaux Dirigés Compilation Feuille 3#3 Syntaxe des conditionnelles\|TD Feuille 2, §3, ex. 5–6]] |
+| Propriétés de clôture des langages algébriques | [[sources/COMPILATION#Propriétés des langages algébriques.\|COMPILATION, p. 8]] (∪, ·, fini, \*, ∩) ; [[sources/COMPILATION#Page 9 (numérotée 8)\|p. 9]] (∩ avec un langage régulier : construction par triplets) |
+| Problèmes indécidables sur les grammaires algébriques | [[sources/COMPILATION#Page 7 (numérotée 6)\|COMPILATION, p. 7]] (ambiguïté) ; [[sources/COMPILATION#Page 9 (numérotée 8)\|p. 9]] (liste) |
+| Lemme d'itération pour les langages algébriques | [[sources/COMPILATION#Page 9 (numérotée 8)\|COMPILATION, p. 9]] (énoncé) ; [[sources/COMPILATION#Page 10 (numérotée 9)\|p. 10]] (preuve, application à $\{uu\}$) |
+| Traduction dirigée par la syntaxe : attributs et actions sémantiques | [[sources/Travaux Dirigés Compilation Feuille 3#2 Production de code pour expressions arithmétiques\|TD Feuille 3, §2, ex. 3–4]] ; [[sources/COMPILATION#ANALYSE SYNTAXIQUE\|COMPILATION, p. 11]] |
+| Analyse syntaxique par LR(0)-items et automate à pile | [[sources/COMPILATION#ANALYSE SYNTAXIQUE\|COMPILATION, p. 11]] |

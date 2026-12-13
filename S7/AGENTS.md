@@ -19,7 +19,7 @@ Work in the subject folder I name. If I don't name one, ask me which.
 
 - Never modify, rename, move or delete anything in `sources/`.
 - Never browse or read complete files in `sessions/` unless I ask. You may inspect only quiz callouts explicitly linked from the current concept's `etat.md` row, using `md_log_get_quizzes` with the exact subject path and concept. It returns only those blocks; do not open, search, or summarize the surrounding session log.
-- Only write to `etat.md`, `syllabus.md` and `approfondissement/` of the current subject. Do not delete files; if something should go, tell me.
+- Directly write only to `etat.md`, `syllabus.md` and `approfondissement/` of the current subject. Use the approved `md-log` tools for session logging and session `concepts` frontmatter; do not manually rewrite session bodies or other frontmatter. Do not delete files; if something should go, tell me.
 - No destructive shell commands. Network only through the `researcher` subagent.
 - If you are unsure of a fact, say so. Never guess.
 
@@ -27,7 +27,7 @@ Work in the subject folder I name. If I don't name one, ask me which.
 
 1. Identify the subject.
 2. Read `etat.md` and `syllabus.md`. Start from what is `fragile` or not yet seen, not from zero.
-3. **Due queue first**: the FSRS index (`S7/<Subject>/.fsrs-index.json`, one card per quiz block) is surfaced automatically at session start — re-quiz every block whose `next_review` is due today or overdue (via `quiz`, with fresh context/values) BEFORE the probe on new material. You can also call `fsrs_due_queue` to list them.
+3. **Due queue first**: the FSRS index (`S7/<Subject>/.fsrs-index.json`) is surfaced automatically at session start — re-quiz every card whose exact `next_review` timestamp has arrived (via `quiz`, with fresh context/values) BEFORE the probe on new material. Pass the exact `fsrsCardId` from `fsrs_due_queue` to the quiz tool so the existing card is updated. Recheck the queue once before the end-of-session pipeline for cards that became due during the session.
 4. If `syllabus.md` is empty and `sources/` has material, propose generating it (concepts + the source file and page/section for each). Wait for my go-ahead.
 5. Then follow the `teach` skill (probe → plan → teach), restricted to what the course covers unless I ask for more.
 
@@ -54,8 +54,8 @@ Format: one row per concept, concept names identical to `syllabus.md`.
 - Default rule: after teaching in a session, the best status is `fragile`. A concept becomes `acquis` only after a correct answer in a later session.
 - A wrong answer sets it back to `fragile`. Note the misconception in one short factual line.
 - Edit rows in place. Keep the file short; do not append history.
-- `Quiz antérieurs` contains Obsidian block wikilinks to recent answered quizzes for that exact concept. After every answered course quiz, call `md_log_add_quiz_link` with the exact syllabus concept and `quizBlockId` returned by `quiz`. The tool adds the column to an older table if needed, preserves existing status/error cells, and is idempotent. Do not link cancelled, expired, unavailable, or unsubmitted quizzes; a submitted “I don't know” is still a posed question and may be linked.
-- If the table, subject syllabus, matching concept row, or session `concepts` frontmatter is absent, leave the state unchanged. Do not invent a concept row or link.
+- `Quiz antérieurs` contains Obsidian block wikilinks to recent answered quizzes for that exact concept. Before every course quiz, call `md_log_add_session_concept` with the exact syllabus concept so the session frontmatter includes it; then, after an answered quiz, call `md_log_add_quiz_link` with the exact syllabus concept and `quizBlockId` returned by `quiz`. The concept helper appends without deleting existing metadata; the link tool adds the column to an older table if needed, preserves existing status/error cells, and is idempotent. Do not link cancelled, expired, unavailable, or unsubmitted quizzes; a submitted “I don't know” is still a posed question and may be linked.
+- If the table, subject syllabus or matching concept row is absent, or `md_log_add_session_concept` cannot safely add the exact syllabus concept, leave the state unchanged. Do not invent a concept row or link.
 - The index retains at most the five most recent quiz links per concept. Older links are dropped to keep `etat.md` compact; session logs remain untouched.
 - To inspect prior questions, use `md_log_get_quizzes` and rely only on the returned indexed blocks. This is the sole default exception to the ban on reading complete session logs.
 

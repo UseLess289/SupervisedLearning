@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "79bb8e697d17054d",
+        "id": "2cdd7c3d5b13050b",
         "type": "tabs",
         "children": [
           {
-            "id": "b41edf818169c11f",
+            "id": "7f25e5761d424a30",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "S7/IntegrerEntreprise/sessions/main_train.md",
+                "file": "S7/Compilation/sources/COMPILATION.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "main_train"
+              "title": "COMPILATION"
             }
           }
         ]
@@ -93,8 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 283.64453125,
-    "collapsed": true
+    "width": 216.56640625
   },
   "right": {
     "id": "79b1627400fd1a8a",
@@ -154,7 +153,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "S7/IntegrerEntreprise/sessions/main_train.md",
+                "file": "S7/Compilation/sources/COMPILATION.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -213,7 +212,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 910.19921875,
+    "width": 846.625,
     "collapsed": true
   },
   "left-ribbon": {
@@ -227,23 +226,37 @@
       "bases:Create new base": false
     }
   },
-  "active": "b41edf818169c11f",
+  "active": "7f25e5761d424a30",
   "lastOpenFiles": [
+    "S7/Compilation/sedz8L0ZX",
+    "S7/Compilation/sources/sedcOmAAY",
+    "S7/Compilation/syllabus.md",
+    "S7/Compilation/syllabus.md.tmp.116830.d3774e5002ee",
+    "S7/Compilation/sources/Travaux Dirigés Compilation Feuille 3.md",
+    "S7/Compilation/sources/Travaux Dirigés Compilation Feuille 3.md.tmp.116830.54577b2966e6",
+    "S7/Compilation/sources/COMPILATION.md",
+    "S7/Compilation/sources/COMPILATION.pdf",
     "S7/IntegrerEntreprise/sessions/main_train.md",
-    "notes.md~",
+    "S7/IntegrerEntreprise/sources/Thème 3 _ Les conflits collectifs.pdf",
+    "S7/IntegrerEntreprise/sources/Cours 2.md",
+    "S7/ArchitectureReseauxTCPIP/sessions/final_session.md",
+    "S7/ArchitectureReseauxTCPIP/etat.md",
+    "S7/ArchitectureReseauxTCPIP/sources/Cours RE202_2026_2027.pdf",
+    "S7/ArchitectureReseauxTCPIP/sessions/final_session.md.477484.1796664326782.tmp",
+    "S7/ArchitectureReseauxTCPIP/sessions/final_session.md.477484.1796663834875.tmp",
+    "Clippings/Genuine 45Wh Battery for Lenovo V15 G2-ITL G2-ALC G2-IJL G3-IAP G3-ABA 11.1V.md",
+    "Clippings",
+    "S7/CPP/sources/source.md~",
+    "S7/CPP/sources/source.md",
     "S7/IntegrerEntreprise/sources/droit_de_travail_1.webp",
     "S7/IntegrerEntreprise/sources/droit_de_travail_2.webp",
     "S7/IntegrerEntreprise/sources/droit_de_travail_3.webp",
     "S7/IntegrerEntreprise/sources/droit_de_travail_4.webp",
-    "S7/IntegrerEntreprise/sources/Economie_Partie1_Cours.pdf",
-    "S7/IntegrerEntreprise/sources/Cours 2.md",
     "S7/IntegrerEntreprise/sources/Cours 1.md",
     "S7/IntegrerEntreprise/syllabus.md",
     "S7/IntegrerEntreprise/etat.md",
-    "S7/ArchitectureReseauxTCPIP/sources/Cours RE202_2026_2027.pdf",
     "S7/ArchitectureReseauxTCPIP/sessions/TD_addressage_sousdivision.md",
     "S7/ArchitectureReseauxTCPIP/sessions/PT3.md",
-    "S7/ArchitectureReseauxTCPIP/etat.md",
     "S7/ArchitectureReseauxTCPIP/sessions/PT2.md",
     "notes.md",
     "S7/ArchitectureReseauxTCPIP/sessions/arp_to_pt3.md",
@@ -253,27 +266,14 @@
     "S7/ArchitectureReseauxTCPIP/sources/reso9.webp",
     "S7/ArchitectureReseauxTCPIP/sources/reso8.webp",
     "S7/ArchitectureReseauxTCPIP/sources/reso7.webp",
-    "Downloads/blabla_2A/astien_3",
-    "Downloads/blabla_2A",
-    "Downloads",
     "S7/ArchitectureReseauxTCPIP/sessions/begin_to_arp.md",
     "S7/ArchitectureReseauxTCPIP/sources/Cours RE202_2026_2027.md",
-    "blabla_2A.zip",
     "S7/ArchitectureReseauxTCPIP/syllabus.md",
     "S7/ArchitectureReseauxTCPIP/sessions/Fragmentation_paquets_2.md",
     "S7/ArchitectureReseauxTCPIP/sessions/Fragmentation_paquets_1.md",
     "S7/ArchitectureReseauxTCPIP/sessions/test-v2.md",
-    "S7/ArchitectureReseauxTCPIP/approfondissement/anki-export-2026-12-01.tsv",
-    "S7/ArchitectureReseauxTCPIP/approfondissement",
     "S7/AlgorithmiqueParallele/sessions/Untitled.md",
     "S7/AlgorithmiqueParallele/sessions/rev_CHAP1_finale.md",
-    "S7/AlgorithmiqueParallele/sources/Chapitre 3 -- Preuve de la profondeur du tri.md",
-    "S7/PFA/Sujets",
-    "S7/AlgorithmiqueParallele/sessions/rev_CHAP4_finale.md",
-    "S7/AlgorithmiqueParallele/sessions/rev_CHAP3_finale.md",
-    "S7/AlgorithmiqueParallele/sources/Chapitre 3 -- Tri randomisé.md",
-    "S7/AlgorithmiqueParallele/sources/Chapitre 2 -- PRAM.md",
-    "S7/AlgorithmiqueParallele/sessions/rev_CHAP2_finale.md",
     "S7/AlgorithmiqueParallele/sources/AlgoTournoi.canvas",
     "rupture de contrat de travail.canvas",
     "Untitled.canvas",

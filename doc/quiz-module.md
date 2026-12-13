@@ -46,10 +46,10 @@ Les fichiers temporaires du pont sont sous `.obsidian/plugins/pi-quiz-bridge/bri
 | `.pi/lib/quiz-bridge.ts` | Protocole de fichiers JSON, validation des réponses, attente de réponse et d’accusé, publication de la correction et nettoyage des fichiers du pont. |
 | `.pi/lib/quiz-grading.ts` | Note les sélections en comparaison d’ensembles exacts; « Je ne sais pas » donne un état non noté. |
 | `.pi/lib/quiz-position.ts` | Mélange les choix et équilibre en mémoire les positions correctes des quiz à choix unique au cours d’une session. |
-| `.pi/lib/quiz-identity.ts` | Dérive un ID de bloc Obsidian stable à partir de l’identifiant d’appel d’outil Pi. |
+| `.pi/lib/quiz-identity.ts` | Dérive un ID de bloc Obsidian par tentative et résout séparément l’ID FSRS stable d’une carte. |
 | `.pi/lib/quiz-log.ts` | Sérialise le résultat complet du quiz sous la forme d’un callout Markdown unique. |
-| `.pi/lib/quiz-index.ts` | Valide, ajoute et relit les liens des quiz antérieurs dans la colonne `Quiz antérieurs` d’`etat.md`. |
-| `.pi/extensions/md-log.ts` | Commandes `/md-log`, `/md-unlog`, gestion du statut, backfill et écriture des échanges quiz et `reasoning_probe` dans la note liée; expose les outils d’index. |
+| `.pi/lib/quiz-index.ts` | Ajoute de façon non destructive les concepts validés au frontmatter et valide/relit les liens de quiz indexés dans `etat.md`. |
+| `.pi/extensions/md-log.ts` | Commandes `/md-log`, `/md-unlog`, gestion du statut, backfill et écriture des échanges quiz et `reasoning_probe`; expose les outils d’index et d’ajout de concept de séance. |
 | `.obsidian/plugins/pi-quiz-bridge/main.js` | Plugin Obsidian : surveille les requêtes, ouvre la vue, collecte la réponse, affiche le feedback dans la carte initiale et écrit l’accusé. |
 | `.obsidian/plugins/pi-quiz-bridge/manifest.json` | Identité, version, description et prérequis de plateforme du plugin local (`isDesktopOnly: true`). |
 | `.obsidian/plugins/pi-quiz-bridge/styles.css` | Styles de la vue et des cartes. |
@@ -122,9 +122,9 @@ L’appel demande une question unique, au moins deux options, une `correctAnswer
 
 `multiSelect: true` indique plusieurs bonnes réponses. La notation compare alors la sélection à l’ensemble exact des bonnes valeurs. `concept` est facultatif dans le schéma, mais pour un quiz de cours l’extension demande le nom exact du concept de `syllabus.md`. Une réponse libre de sondage avancé après les quiz relève désormais de l’outil distinct `reasoning_probe`, pas de `quiz`; les thèmes qui restent opaques sont recueillis à la fin avec `ask_user_question` en terminal.
 
-Pi calcule la correction; le plugin affiche le feedback transmis par Pi et ne décide pas si la réponse est correcte. « Je ne sais pas », annulation, expiration et indisponibilité restent des états distincts d’une réponse fausse.
+Pi calcule la correction; le plugin affiche le feedback transmis par Pi et ne décide pas si la réponse est correcte. « Je ne sais pas », annulation, expiration et indisponibilité restent des états distincts d’une réponse fausse. Pour une révision FSRS, transmettre au quiz le `fsrsCardId` stable retourné par `fsrs_due_queue`; le nouveau quiz conserve son propre `quizBlockId` pour journaliser la tentative. Sans `fsrsCardId`, une nouvelle carte FSRS est créée à partir de l’ID de tentative.
 
-`reasoning_probe` ne modifie pas ce contrat de quiz : il recueille une réponse libre en terminal sans notation automatique, puis l’agent l’analyse. Ce sondage ne passe pas par le pont ni l’interface Obsidian.
+`reasoning_probe` ne modifie pas ce contrat de quiz : il recueille une réponse libre en terminal sans notation automatique, puis l’agent l’analyse. Ce sondage ne passe pas par le pont ni l’interface Obsidian. Avant d’indexer un quiz de cours, `md_log_add_session_concept` ajoute sans suppression son concept exact au frontmatter `concepts` de la note liée; cela permet aussi d’indexer les révisions effectuées avant le Plan.
 
 ## Mélange et équilibre des choix
 
