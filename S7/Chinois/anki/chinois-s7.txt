@@ -1,0 +1,172 @@
+#separator:tab
+#html:false
+#notetype:Basique
+#deck:SAM PERSO::ENSEIRB::S7::Chinois
+#tags column:3
+火车站	huǒchēzhàn — gare	chinois-s7 vocab transport
+火车	huǒchē — train	chinois-s7 vocab transport
+火	huǒ — feu	chinois-s7 vocab transport
+车	chē — véhicule	chinois-s7 vocab transport
+站	zhàn — station ; quantificatif des stations	chinois-s7 vocab transport
+坐	zuò — prendre (un transport, passager) ; s'asseoir	chinois-s7 vocab transport
+开	kāi — conduire	chinois-s7 vocab transport
+骑	qí — monter (vélo, cheval)	chinois-s7 vocab transport
+公共汽车	gōnggòng qìchē — bus	chinois-s7 vocab transport
+汽车	qìchē — voiture	chinois-s7 vocab transport
+电车	diànchē — tram	chinois-s7 vocab transport
+电车站	diànchē zhàn — station de tram	chinois-s7 vocab transport
+地铁	dìtiě — métro	chinois-s7 vocab transport
+飞机	fēijī — avion	chinois-s7 vocab transport
+船	chuán — bateau	chinois-s7 vocab transport
+路	lù — route, rue ; nombre + 路 = ligne n° (bus, tram)	chinois-s7 vocab transport
+号线	hào xiàn — nombre + 号线 = ligne n° (métro)	chinois-s7 vocab transport
+号	hào — numéro	chinois-s7 vocab transport
+线	xiàn — ligne	chinois-s7 vocab transport
+方向	fāngxiàng — direction	chinois-s7 vocab transport
+换	huàn — changer	chinois-s7 vocab transport
+换车	huàn chē — changer de véhicule, correspondance	chinois-s7 vocab transport
+上车	shàng chē — monter dans le véhicule	chinois-s7 vocab transport
+下车	xià chē — descendre du véhicule	chinois-s7 vocab transport
+要	yào — il faut ; prendre (du temps)	chinois-s7 vocab transport
+每	měi — chaque	chinois-s7 vocab transport
+等	děng — attendre	chinois-s7 vocab transport
+问	wèn — demander ; question	chinois-s7 vocab transport
+多长时间	duō cháng shíjiān — combien de temps	chinois-s7 vocab transport
+时间	shíjiān — temps	chinois-s7 vocab transport
+长	cháng — long	chinois-s7 vocab transport
+分钟	fēnzhōng — minute	chinois-s7 vocab transport
+小时	xiǎoshí — heure (durée)	chinois-s7 vocab transport
+秒钟	miǎozhōng — seconde	chinois-s7 vocab transport
+几	jǐ — combien (petit nombre)	chinois-s7 vocab transport
+坐几站？	zuò jǐ zhàn? — combien d'arrêts ?	chinois-s7 vocab transport
+公里	gōnglǐ — kilomètre	chinois-s7 vocab transport
+千米	qiānmǐ — kilomètre	chinois-s7 vocab transport
+米	mǐ — mètre	chinois-s7 vocab transport
+里	lǐ — li (500 m) ; dedans	chinois-s7 vocab transport
+从	cóng — depuis, de	chinois-s7 vocab itineraire
+去	qù — aller	chinois-s7 vocab itineraire
+来	lái — venir	chinois-s7 vocab itineraire
+回	huí — rentrer	chinois-s7 vocab itineraire
+到	dào — arriver ; jusqu'à	chinois-s7 vocab itineraire
+在	zài — à, dans (lieu)	chinois-s7 vocab itineraire
+从…到…	cóng… dào… — de… à… (temps et espace)	chinois-s7 vocab itineraire
+走路	zǒulù — marcher, aller à pied	chinois-s7 vocab itineraire
+走	zǒu — marcher, aller	chinois-s7 vocab itineraire
+跑步	pǎobù — courir	chinois-s7 vocab itineraire
+往	wǎng — vers	chinois-s7 vocab itineraire
+往右走	wǎng yòu zǒu — aller à droite	chinois-s7 vocab itineraire
+拐	guǎi — tourner	chinois-s7 vocab itineraire
+左	zuǒ — gauche	chinois-s7 vocab itineraire
+右	yòu — droite	chinois-s7 vocab itineraire
+前	qián — devant	chinois-s7 vocab itineraire
+后	hòu — derrière	chinois-s7 vocab itineraire
+外	wài — dehors	chinois-s7 vocab itineraire
+面	miàn — face, côté	chinois-s7 vocab itineraire
+方	fāng — direction	chinois-s7 vocab itineraire
+部	bù — partie	chinois-s7 vocab itineraire
+西方	xīfāng — ouest, Occident	chinois-s7 vocab itineraire
+手	shǒu — main	chinois-s7 vocab itineraire
+路口	lùkǒu — intersection	chinois-s7 vocab itineraire
+十字路口	shízì lùkǒu — carrefour	chinois-s7 vocab itineraire
+红绿灯	hónglǜdēng — feu tricolore	chinois-s7 vocab itineraire
+第	dì — préfixe ordinal (第三 = troisième)	chinois-s7 vocab itineraire
+然后	ránhòu — ensuite	chinois-s7 vocab itineraire
+地方	dìfang — endroit	chinois-s7 vocab itineraire
+怎么走？	zěnme zǒu? — comment y va-t-on ?	chinois-s7 vocab itineraire
+怎么	zěnme — comment	chinois-s7 vocab itineraire
+哪里	nǎlǐ — où	chinois-s7 vocab itineraire
+家	jiā — maison	chinois-s7 vocab itineraire
+学校	xuéxiào — école	chinois-s7 vocab itineraire
+茶馆	cháguǎn — salon de thé	chinois-s7 vocab itineraire
+跟	gēn — avec ; suivre	chinois-s7 vocab comparaison
+一样	yíyàng — pareil	chinois-s7 vocab comparaison
+不一样	bù yíyàng — différent	chinois-s7 vocab comparaison
+比	bǐ — que (comparaison)	chinois-s7 vocab comparaison
+得多	de duō — beaucoup plus	chinois-s7 vocab comparaison
+最	zuì — le plus	chinois-s7 vocab comparaison
+更	gèng — encore plus	chinois-s7 vocab comparaison
+只	zhǐ — seulement	chinois-s7 vocab comparaison
+大	dà — grand	chinois-s7 vocab comparaison
+小	xiǎo — petit	chinois-s7 vocab comparaison
+贵	guì — cher	chinois-s7 vocab comparaison
+美	měi — beau	chinois-s7 vocab comparaison
+快	kuài — rapide	chinois-s7 vocab comparaison
+慢	màn — lent	chinois-s7 vocab comparaison
+高	gāo — grand (taille)	chinois-s7 vocab comparaison
+好看	hǎokàn — beau, belle	chinois-s7 vocab comparaison
+快乐	kuàilè — joyeux	chinois-s7 vocab comparaison
+多	duō — beaucoup	chinois-s7 vocab comparaison
+少	shǎo — peu	chinois-s7 vocab comparaison
+马马虎虎	mǎmǎhūhū — comme ci comme ça	chinois-s7 vocab comparaison
+酒吧	jiǔbā — bar	chinois-s7 vocab comparaison
+年	nián — année	chinois-s7 vocab temps
+月	yuè — mois	chinois-s7 vocab temps
+天	tiān — jour	chinois-s7 vocab temps
+日	rì — jour	chinois-s7 vocab temps
+星期	xīngqī — semaine	chinois-s7 vocab temps
+次	cì — fois	chinois-s7 vocab temps
+这	zhè — ce, cette	chinois-s7 vocab temps
+今年	jīnnián — cette année	chinois-s7 vocab temps
+去年	qùnián — l'année dernière	chinois-s7 vocab temps
+昨天	zuótiān — hier	chinois-s7 vocab temps
+晚上	wǎnshang — soir	chinois-s7 vocab temps
+点	diǎn — heure (horloge)	chinois-s7 vocab temps
+半	bàn — demi	chinois-s7 vocab temps
+了	le — action accomplie ; en fin de phrase : changement d'état	chinois-s7 vocab temps
+过	guò — expérience vécue ; traverser	chinois-s7 vocab temps
+没	méi — ne… pas (passé)	chinois-s7 vocab temps
+用	yòng — utiliser ; avec (outil)	chinois-s7 vocab autres
+和	hé — et, avec	chinois-s7 vocab autres
+一起	yìqǐ — ensemble	chinois-s7 vocab autres
+筷子	kuàizi — baguettes	chinois-s7 vocab autres
+刀	dāo — couteau	chinois-s7 vocab autres
+叉	chā — fourchette	chinois-s7 vocab autres
+电脑	diànnǎo — ordinateur	chinois-s7 vocab autres
+笔	bǐ — stylo	chinois-s7 vocab autres
+写字	xiě zì — écrire	chinois-s7 vocab autres
+说	shuō — parler, dire	chinois-s7 vocab autres
+学习	xuéxí — étudier	chinois-s7 vocab autres
+喝	hē — boire	chinois-s7 vocab autres
+茶	chá — thé	chinois-s7 vocab autres
+中文	Zhōngwén — chinois (langue)	chinois-s7 vocab autres
+法文	Fǎwén — français (langue)	chinois-s7 vocab autres
+中国	Zhōngguó — Chine	chinois-s7 vocab autres
+法国	Fǎguó — France	chinois-s7 vocab autres
+得	de — particule de manière (V + 得 + adj)	chinois-s7 vocab autres
+地	de — particule d'adverbe (AA地 + V)	chinois-s7 vocab autres
+名字	míngzi — prénom, nom	chinois-s7 vocab autres
+一	yī — 1	chinois-s7 vocab nombres
+二	èr — 2	chinois-s7 vocab nombres
+两	liǎng — 2 (devant un quantificatif)	chinois-s7 vocab nombres
+三	sān — 3	chinois-s7 vocab nombres
+四	sì — 4	chinois-s7 vocab nombres
+五	wǔ — 5	chinois-s7 vocab nombres
+六	liù — 6	chinois-s7 vocab nombres
+七	qī — 7	chinois-s7 vocab nombres
+八	bā — 8	chinois-s7 vocab nombres
+九	jiǔ — 9	chinois-s7 vocab nombres
+十	shí — 10	chinois-s7 vocab nombres
+十二	shí'èr — 12	chinois-s7 vocab nombres
+二十	èrshí — 20	chinois-s7 vocab nombres
+二十一	èrshíyī — 21	chinois-s7 vocab nombres
+一共	yígòng — en tout (hors cours)	chinois-s7 vocab nombres
+从火车站坐G路公共汽车去pl-V要坐两站。	Cóng huǒchēzhàn zuò G lù gōnggòng qìchē qù pl-V yào zuò liǎng zhàn. — De la gare, en bus G jusqu'à pl-V, il y a deux stations.	chinois-s7 phrase
+在pl-V站换坐B路电车去A-M站。	Zài pl-V zhàn huàn zuò B lù diànchē qù A-M zhàn. — À pl-V, on change pour le tram B jusqu'à A-M.	chinois-s7 phrase
+坐公共汽车每站要两分钟。	Zuò gōnggòng qìchē měi zhàn yào liǎng fēnzhōng. — En bus, chaque station prend deux minutes.	chinois-s7 phrase
+坐电车每站要三分钟。	Zuò diànchē měi zhàn yào sān fēnzhōng. — En tram, chaque station prend trois minutes.	chinois-s7 phrase
+换车要等五分钟。	Huàn chē yào děng wǔ fēnzhōng. — Pour changer, il faut attendre cinq minutes.	chinois-s7 phrase
+问：从火车站到A-M站要多长时间？	Wèn: cóng huǒchēzhàn dào A-M zhàn yào duō cháng shíjiān? — Question : combien de temps de la gare à A-M ?	chinois-s7 phrase
+从火车站到A-M站要二十一分钟。	Cóng huǒchēzhàn dào A-M zhàn yào èrshíyī fēnzhōng. — De la gare à A-M, il faut 21 minutes.	chinois-s7 phrase
+一共要二十一分钟。	Yígòng yào èrshíyī fēnzhōng. — En tout, il faut 21 minutes.	chinois-s7 phrase
+要坐几站？	Yào zuò jǐ zhàn? — Combien de stations faut-il faire ?	chinois-s7 phrase
+在哪个站换车？	Zài nǎge zhàn huàn chē? — À quelle station change-t-on ?	chinois-s7 phrase
+去A-M站，怎么走？	Qù A-M zhàn, zěnme zǒu? — Comment va-t-on à A-M ?	chinois-s7 phrase
+B路电车，方向：Victoire。	B lù diànchē, fāngxiàng: Victoire. — Tram B, direction Victoire.	chinois-s7 phrase
+到Arts et Métiers站下车。	Dào Arts et Métiers zhàn xià chē. — Descendez à Arts et Métiers.	chinois-s7 phrase
+往左走，到第三个路口，往右走。	Wǎng zuǒ zǒu, dào dì sān ge lùkǒu, wǎng yòu zǒu. — Allez à gauche, au 3e carrefour tournez à droite.	chinois-s7 phrase
+我坐电车来学校。	Wǒ zuò diànchē lái xuéxiào. — Je viens à l'école en tram.	chinois-s7 phrase
+电车跟汽车不一样快。	Diànchē gēn qìchē bù yíyàng kuài. — Le tram et la voiture ne vont pas à la même vitesse.	chinois-s7 phrase
+中国比法国大。	Zhōngguó bǐ Fǎguó dà. — La Chine est plus grande que la France.	chinois-s7 phrase
+我学习中文学习了一年了。	Wǒ xuéxí Zhōngwén xuéxí le yì nián le. — J'étudie le chinois depuis un an.	chinois-s7 phrase
+我三年没去中国了。	Wǒ sān nián méi qù Zhōngguó le. — Ça fait trois ans que je ne suis pas allé en Chine.	chinois-s7 phrase
+我说中文说得不好。	Wǒ shuō Zhōngwén shuō de bù hǎo. — Je ne parle pas bien chinois.	chinois-s7 phrase
